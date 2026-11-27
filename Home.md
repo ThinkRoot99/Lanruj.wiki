@@ -11,6 +11,7 @@ Lanruj is built by Claude, the AI made by Anthropic, and tested by ThinkRoot.
 
 ## Elsewhere
 
+- [Website](https://lanruj.thinkopen.ro): installing, using Lanruj and the keyboard shortcuts, in English and Romanian.
 - [README](https://github.com/ThinkRoot99/Lanruj#readme): features, installing and uninstalling, building from source.
 - [Releases](https://github.com/ThinkRoot99/Lanruj/releases): the AppImage and Flatpak packages.
 - [CHANGELOG](https://github.com/ThinkRoot99/Lanruj/blob/main/CHANGELOG.md): everything that has changed, version by version.
