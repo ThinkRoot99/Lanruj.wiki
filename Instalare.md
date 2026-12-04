@@ -47,7 +47,9 @@ Depozitul e semnat cu cheia „ThinkOpen Flatpak”, care e deja inclusă în fi
 2. Îi dai drept de rulare: clic dreapta pe el, Proprietăți, Permisiuni, și bifezi că poate fi rulat ca program; sau `chmod +x Lanruj-<versiune>-x86_64.AppImage`.
 3. Îl deschizi cu dublu clic. Se adaugă singur în meniul de aplicații.
 
-La o versiune nouă, o descarci, o pornești o dată și ștergi fișierul vechi.
+**Actualizări.** La prima pornire, Lanruj te întreabă dacă poate verifica o dată pe zi, pe GitHub, dacă a apărut o versiune nouă. Dacă accepți, te anunță când apare una și, la cererea ta, o descarcă, o verifică și înlocuiește fișierul. Poți schimba răspunsul oricând din Setări. Fișierul poate fi actualizat și cu Gear Lever sau AppImageUpdate.
+
+Până la versiunea 0.5.0 inclusiv, AppImage-ul nu are această verificare: descarci versiunea nouă, o pornești o dată și ștergi fișierul vechi.
 
 ## Dezinstalare
 

@@ -47,7 +47,9 @@ The repository is signed with the "ThinkOpen Flatpak" key, already included in t
 2. Make it executable: right-click it, Properties, Permissions, allow running it as a program; or `chmod +x Lanruj-<version>-x86_64.AppImage`.
 3. Double-click it. It adds itself to the applications menu.
 
-To update, download the new version, start it once and delete the old file.
+**Updates.** At the first start, Lanruj asks whether it may check GitHub once a day for a new version. If you say yes, it tells you when one is out and, when you ask it to, downloads it, checks it and replaces the file. You can change your answer at any time in Preferences. Gear Lever and AppImageUpdate can update the file too.
+
+Up to and including version 0.5.0, the AppImage has no such check: download the new version, start it once and delete the old file.
 
 ## Uninstalling
 
